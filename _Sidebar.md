@@ -1,5 +1,5 @@
 **Разделы**
-* [💛Привет, это Basalty Wiki!](https://github.com/basaltyMC/rules/wiki/main)
+* [💛Привет, это Basalty Wiki](https://github.com/basaltyMC/rules/wiki/main)
 * [🚫Запрещено](https://github.com/basaltyMC/rules/wiki/taboo)
 * [💰Экономика, правила в других мирах (Ад, Энд)](https://github.com/basaltyMC/rules/wiki/economy)
 * [📆Ивенты на сервере](https://github.com/basaltyMC/rules/wiki/events)
