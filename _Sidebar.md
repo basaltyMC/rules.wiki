@@ -1,0 +1,10 @@
+**Разделы**
+* [💛Привет, это Basalty Wiki!](https://github.com/basaltyMC/rules/wiki/main)
+* [🚫Запрещено](https://github.com/basaltyMC/rules/wiki/taboo)
+* [💰Экономика, правила в других мирах (Ад, Энд)](https://github.com/basaltyMC/rules/wiki/economy)
+* [📆Ивенты на сервере](https://github.com/basaltyMC/rules/wiki/events)
+* [🌆Ресурспаки](https://github.com/basaltyMC/rules/wiki/rp)
+* [🔮Моды](https://github.com/basaltyMC/rules/wiki/mods)
+* [🎮Дополнения игрового процесса](https://github.com/basaltyMC/rules/wiki/adds)
+* [💜Discord-сервер](https://github.com/basaltyMC/rules/wiki/ds)
+* [💙Группа VK](https://github.com/basaltyMC/rules/wiki/vk)
